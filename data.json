@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T19:42:00",
+    "updated_at": "2026-12-06T19:41:41",
     "periods_days": [
       1,
       5,
@@ -38366,6 +38366,98 @@
           "divergence_type": "share_up_index_down",
           "label": "份额↑ 指数↓（申赎/资金与指数背离）",
           "compare_date": "2026-10-06"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "hs300_close": 4005.791,
+      "top2_scale_yi": 3601.128126,
+      "all8_scale_yi": 5778.767657,
+      "other6_scale_yi": 2177.639531,
+      "all8_shares_yi": 1511.555243,
+      "top2_shares_yi": 916.130317,
+      "other6_shares_yi": 595.424926,
+      "etf_per_code_yi": {
+        "510300": 2335.002185,
+        "510310": 1266.125941,
+        "510330": 1017.678086,
+        "159919": 926.449483,
+        "515330": 118.476669,
+        "159925": 27.068473,
+        "510360": 48.644161,
+        "510350": 39.322659
+      },
+      "etf_per_code_shares_yi": {
+        "510300": 579.343877,
+        "510310": 336.78644,
+        "510330": 234.434498,
+        "159919": 213.320166,
+        "515330": 100.917094,
+        "159925": 6.618209,
+        "510360": 31.133812,
+        "510350": 9.001147
+      },
+      "periods": {
+        "1": {
+          "sufficient": true,
+          "days": 1,
+          "etf_change_pct": 0.0,
+          "index_change_pct": 0.0,
+          "etf_trend": "flat",
+          "index_trend": "flat",
+          "divergence": false,
+          "divergence_type": "none",
+          "label": "无背离",
+          "compare_date": "2026-12-05"
+        },
+        "5": {
+          "sufficient": true,
+          "days": 5,
+          "etf_change_pct": 2.9921,
+          "index_change_pct": -2.6378,
+          "etf_trend": "up",
+          "index_trend": "down",
+          "divergence": true,
+          "divergence_type": "share_up_index_down",
+          "label": "份额↑ 指数↓（申赎/资金与指数背离）",
+          "compare_date": "2026-12-01"
+        },
+        "13": {
+          "sufficient": true,
+          "days": 13,
+          "etf_change_pct": 28.2311,
+          "index_change_pct": 1.1999,
+          "etf_trend": "up",
+          "index_trend": "up",
+          "divergence": false,
+          "divergence_type": "none",
+          "label": "无背离",
+          "compare_date": "2026-11-23"
+        },
+        "30": {
+          "sufficient": true,
+          "days": 30,
+          "etf_change_pct": 51.3092,
+          "index_change_pct": -1.1959,
+          "etf_trend": "up",
+          "index_trend": "down",
+          "divergence": true,
+          "divergence_type": "share_up_index_down",
+          "label": "份额↑ 指数↓（申赎/资金与指数背离）",
+          "compare_date": "2026-11-06"
+        },
+        "60": {
+          "sufficient": true,
+          "days": 60,
+          "etf_change_pct": 156.3482,
+          "index_change_pct": -8.0738,
+          "etf_trend": "up",
+          "index_trend": "down",
+          "divergence": true,
+          "divergence_type": "share_up_index_down",
+          "label": "份额↑ 指数↓（申赎/资金与指数背离）",
+          "compare_date": "2026-10-07"
         }
       }
     }
